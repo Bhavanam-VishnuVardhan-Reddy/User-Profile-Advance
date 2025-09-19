@@ -1,0 +1,82 @@
+.modal-overlay {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100vw;
+	height: 100vh;
+	background: rgba(0,0,0,0.5);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	z-index: 1000;
+}
+.modal-content {
+	background: #fff;
+	padding: 32px 36px 24px 36px;
+	border-radius: 12px;
+	min-width: 340px;
+	max-width: 95vw;
+	box-shadow: 0 4px 24px rgba(0,0,0,0.18);
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.modal-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 8px;
+}
+.modal-close-btn {
+	background: none;
+	border: none;
+	font-size: 22px;
+	cursor: pointer;
+	color: #888;
+	transition: color 0.2s;
+}
+.modal-close-btn:hover {
+	color: #f5222d;
+}
+.modal-content form > div {
+	margin-bottom: 16px;
+}
+.modal-content label {
+	font-weight: 500;
+	margin-right: 8px;
+}
+.modal-content input[type="text"],
+.modal-content input[type="email"],
+.modal-content input[type="tel"] {
+	padding: 6px 10px;
+	border: 1px solid #d9d9d9;
+	border-radius: 4px;
+	font-size: 15px;
+	width: 220px;
+	margin-left: 4px;
+}
+.modal-content input[type="text"]:focus,
+.modal-content input[type="email"]:focus,
+.modal-content input[type="tel"]:focus {
+	border-color: #1890ff;
+	outline: none;
+}
+.modal-content input[type="button"],
+.modal-content input[type="submit"] {
+	padding: 6px 18px;
+	border-radius: 4px;
+	border: none;
+	background: #1890ff;
+	color: #fff;
+	font-weight: 500;
+	font-size: 15px;
+	cursor: pointer;
+	margin-right: 8px;
+	transition: background 0.2s;
+}
+.modal-content input[type="button"]:hover,
+.modal-content input[type="submit"]:hover {
+	background: #40a9ff;
+}
+.modal-content span {
+	font-size: 13px;
+	margin-left: 8px;
+}

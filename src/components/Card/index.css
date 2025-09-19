@@ -1,0 +1,71 @@
+.user-card {
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+	padding: 24px 18px 18px 18px;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	transition: box-shadow 0.2s, transform 0.2s;
+	min-height: 340px;
+	position: relative;
+}
+.user-card:hover {
+	box-shadow: 0 6px 24px rgba(24,144,255,0.13);
+	transform: translateY(-2px) scale(1.01);
+}
+.user-card img {
+	width: 120px;
+	height: 120px;
+	margin-bottom: 12px;
+	border: 2px solid #e6f7ff;
+	background: #f0f5ff;
+}
+.user-card h3 {
+	margin: 0 0 6px 0;
+	font-size: 1.18rem;
+	color: #222;
+	font-weight: 600;
+}
+.user-card p {
+	margin: 2px 0;
+	color: #555;
+	font-size: 15px;
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+.user-card {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-top: 16px;
+}
+.user-actions{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-evenly;
+}
+.user-card button {
+	background: none;
+	border: none;
+	font-size: 20px;
+	cursor: pointer;
+	color: #888;
+	transition: color 0.2s;
+	padding: 4px 6px;
+	border-radius: 4px;
+}
+.user-card button:hover {
+	color: #1890ff;
+	background: #f0f5ff;
+}
+.user-card button:active {
+	color: #f5222d;
+}
+.user-card hr {
+	border: none;
+	border-top: 1px solid #f0f0f0;
+	margin: 8px 0;
+	width: 100%;
+}
